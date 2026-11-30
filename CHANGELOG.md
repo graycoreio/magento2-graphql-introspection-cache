@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.2.3](https://github.com/graycoreio/magento2-graphql-introspection-cache/compare/v0.2.2...v0.2.3) (2026-11-30)
+
+
+### Bug Fixes
+
+* skip introspection selections and arguments that are not literals ([#33](https://github.com/graycoreio/magento2-graphql-introspection-cache/issues/33)) ([dc0a742](https://github.com/graycoreio/magento2-graphql-introspection-cache/commit/dc0a742556d61a6ae4ee359e2d81d4351206974b))
+
 ## [0.2.2](https://github.com/graycoreio/magento2-graphql-introspection-cache/compare/v0.2.1...v0.2.2) (2026-05-18)
 
 
