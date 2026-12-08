@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.2.4](https://github.com/graycoreio/magento2-graphql-introspection-cache/compare/v0.2.3...v0.2.4) (2026-12-08)
+
+
+### Bug Fixes
+
+* support the options argument added in webonyx/graphql-php v15.45.0 ([#38](https://github.com/graycoreio/magento2-graphql-introspection-cache/issues/38)) ([8a4b9d3](https://github.com/graycoreio/magento2-graphql-introspection-cache/commit/8a4b9d39f5670c3876331aff6b1686ceed67dcaa))
+
 ## [0.2.3](https://github.com/graycoreio/magento2-graphql-introspection-cache/compare/v0.2.2...v0.2.3) (2026-11-30)
 
 
