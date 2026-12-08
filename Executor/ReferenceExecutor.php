@@ -68,6 +68,7 @@ class ReferenceExecutor extends \GraphQL\Executor\ReferenceExecutor
         ?string $operationName,
         callable $fieldResolver,
         ?callable $argsMapper = null,
+        array $options = [],
     ): ExecutorImplementation {
         $reflectionMethod = new ReflectionMethod(\GraphQL\Executor\ReferenceExecutor::class, 'buildExecutionContext');
         if ($reflectionMethod->isPrivate()) {
@@ -100,6 +101,11 @@ class ReferenceExecutor extends \GraphQL\Executor\ReferenceExecutor
                 $argsMapper ?? Executor::getDefaultArgsMapper(),
                 $promiseAdapter,
             ];
+
+            // `$options` was added in webonyx/graphql-php v15.45.0
+            if ($reflectionMethod->getNumberOfParameters() > count($args) - 1) {
+                $args[] = $options;
+            }
         }
 
         $exeContext = $reflectionMethod->invoke(
